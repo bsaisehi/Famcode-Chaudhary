@@ -2,11 +2,11 @@
   "Author": "Shiv Chaudhary",
   "Telegram": "https://t.me/VoidXDevs",
   "name": "FanCode Live Matches API",
-  "updatedAt": "28/11/2026, 06:31:09 pm",
-  "_src_updated": "11:58:30 PM 28-11-2026",
-  "total_matches": 30,
+  "updatedAt": "28/11/2026, 11:56:43 pm",
+  "_src_updated": "05:24:46 AM 29-11-2026",
+  "total_matches": 40,
   "live_matches": 0,
-  "upcoming_matches": 30,
+  "upcoming_matches": 40,
   "matches": [
     {
       "category": "Cricket",
@@ -90,43 +90,6 @@
       "status": "UPCOMING",
       "startTime": "01:45:00 PM 29-11-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/wevb.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Real Madrid vs Deportivo Alaves (LALIGA 2026-27)",
-      "tournament": "LALIGA 2026-27",
-      "match_id": 4247704,
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 29-11-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247704_53004_RM_ALA_FC-Web.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -491,6 +454,43 @@
     },
     {
       "category": "Football",
+      "title": "Real Sociedad vs Sevilla FC (LALIGA 2026-27)",
+      "tournament": "LALIGA 2026-27",
+      "match_id": 4247701,
+      "status": "UPCOMING",
+      "startTime": "01:30:00 AM 30-11-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247701_53004_RS_SEV_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
       "title": "RCD Mallorca vs Castellón (LALIGA Hypermotion 2026-27)",
       "tournament": "LALIGA Hypermotion 2026-27",
       "match_id": 4251119,
@@ -528,12 +528,12 @@
     },
     {
       "category": "Football",
-      "title": "Real Sociedad vs Sevilla FC (LALIGA 2026-27)",
-      "tournament": "LALIGA 2026-27",
-      "match_id": 4247701,
+      "title": "Almería vs Sporting de Gijón (LALIGA Hypermotion 2026-27)",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": 4251120,
       "status": "UPCOMING",
       "startTime": "01:30:00 AM 30-11-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247701_53004_RS_SEV_FC-Web.png",
+      "image": "https://images.fancode.com/aig/match/v1795678540542/4251120_CASACARDS_APP.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -571,43 +571,6 @@
       "status": "UPCOMING",
       "startTime": "02:10:00 PM 29-11-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Almería vs Sporting de Gijón (LALIGA Hypermotion 2026-27)",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "match_id": 4251120,
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 30-11-2026",
-      "image": "https://images.fancode.com/aig/match/v1795678540542/4251120_CASACARDS_APP.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -1089,6 +1052,413 @@
       "status": "UPCOMING",
       "startTime": "03:30:00 PM 01-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4248770_53053_PHG_SHG_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Johor Darul Ta'zim vs Daejeon Hana Citizen FC (AFC Champions League Elite 2026-27)",
+      "tournament": "AFC Champions League Elite 2026-27",
+      "match_id": 4248771,
+      "status": "UPCOMING",
+      "startTime": "05:45:00 PM 01-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4248771_53053_JDT_DAC_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Beijing Guoan vs Ratchaburi (AFC Champions League Elite 2026-27)",
+      "tournament": "AFC Champions League Elite 2026-27",
+      "match_id": 4248772,
+      "status": "UPCOMING",
+      "startTime": "05:45:00 PM 01-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4248772_53053_BEI_RAT_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Buriram United vs Kyoto Sanga (AFC Champions League Elite 2026-27)",
+      "tournament": "AFC Champions League Elite 2026-27",
+      "match_id": 4248773,
+      "status": "UPCOMING",
+      "startTime": "05:45:00 PM 01-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4248773_53053_BU_KYS_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Gulf Giants vs Sharjah Warriorz (DP World ILT20 2026)",
+      "tournament": "DP World ILT20 2026",
+      "match_id": 4251062,
+      "status": "UPCOMING",
+      "startTime": "08:00:00 PM 01-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251062_53162_GG_SW_FC-WEB.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "FC Bayern Munich vs Hertha BSC (DFB Pokal 2026-27)",
+      "tournament": "DFB Pokal 2026-27",
+      "match_id": 4250741,
+      "status": "UPCOMING",
+      "startTime": "01:15:00 AM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Golf",
+      "title": "NY vs DET vs Palm Beach Gardens, FL (WTGL 2026)",
+      "tournament": "WTGL 2026",
+      "match_id": 4250618,
+      "status": "UPCOMING",
+      "startTime": "06:30:00 AM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/7_web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Australia vs England (England tour of Australia, 2026)",
+      "tournament": "England tour of Australia, 2026",
+      "match_id": 4250647,
+      "status": "UPCOMING",
+      "startTime": "01:45:00 PM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/wevb.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Abu Dhabi Knight Riders vs Desert Vipers (DP World ILT20 2026)",
+      "tournament": "DP World ILT20 2026",
+      "match_id": 4251063,
+      "status": "UPCOMING",
+      "startTime": "03:30:00 PM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251063_53162_ADKR_DV_FC-WEB.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Jeonbuk Motors vs Gamba Osaka (AFC Champions League Elite 2026-27)",
+      "tournament": "AFC Champions League Elite 2026-27",
+      "match_id": 4248774,
+      "status": "UPCOMING",
+      "startTime": "03:30:00 PM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4248774_53053_JNB_OSK_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "The Cong - Viettel FC vs Persib Bandung (AFC Champions League Two 2026-27)",
+      "tournament": "AFC Champions League Two 2026-27",
+      "match_id": 4249041,
+      "status": "UPCOMING",
+      "startTime": "03:30:00 PM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249041_53057_CV_PER_fc-web_1789025066147.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Seoul vs Melbourne Victory (AFC Champions League Two 2026-27)",
+      "tournament": "AFC Champions League Two 2026-27",
+      "match_id": 4249042,
+      "status": "UPCOMING",
+      "startTime": "03:30:00 PM 02-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249042_53057_SE_MLV_fc-web_1789025066863.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
