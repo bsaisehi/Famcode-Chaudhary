@@ -2,464 +2,20 @@
   "Author": "Shiv Chaudhary",
   "Telegram": "https://t.me/VoidXDevs",
   "name": "FanCode Live Matches API",
-  "updatedAt": "12/12/2026, 10:59:44 am",
-  "_src_updated": "03:57:59 PM 12-12-2026",
-  "total_matches": 31,
+  "updatedAt": "13/12/2026, 02:35:05 am",
+  "_src_updated": "07:59:57 AM 13-12-2026",
+  "total_matches": 34,
   "live_matches": 0,
-  "upcoming_matches": 31,
+  "upcoming_matches": 34,
   "matches": [
-    {
-      "category": "Cricket",
-      "title": "Australia vs New Zealand (New Zealand tour of Australia, 2026-27)",
-      "tournament": "New Zealand tour of Australia, 2026-27",
-      "match_id": 4250959,
-      "status": "PAUSED",
-      "startTime": "07:50:00 AM 09-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
     {
       "category": "Cricket",
       "title": "South Africa vs Bangladesh (Bangladesh tour of South Africa, 2026)",
       "tournament": "Bangladesh tour of South Africa, 2026",
-      "match_id": 4250656,
+      "match_id": 4250657,
       "status": "UPCOMING",
-      "startTime": "09:30:00 PM 12-12-2026",
+      "startTime": "09:30:00 PM 13-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Cricket",
-      "title": "West Indies Women vs Pakistan Women (Pakistan Women tour of West Indies, 2026)",
-      "tournament": "Pakistan Women tour of West Indies, 2026",
-      "match_id": 4251262,
-      "status": "UPCOMING",
-      "startTime": "04:00:00 AM 13-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/ahahah_1796392308621.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Cricket",
-      "title": "Mumbai Xtreme vs Delhi Legends (Super T10 League 2026)",
-      "tournament": "Super T10 League 2026",
-      "match_id": 4251569,
-      "status": "UPCOMING",
-      "startTime": "05:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Cricket",
-      "title": "Desert Vipers vs Abu Dhabi Knight Riders (DP World ILT20 2026)",
-      "tournament": "DP World ILT20 2026",
-      "match_id": 4251075,
-      "status": "UPCOMING",
-      "startTime": "08:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-WEB.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Cricket",
-      "title": "Bihar Yoddhas vs UP Challengers (Super T10 League 2026)",
-      "tournament": "Super T10 League 2026",
-      "match_id": 4251570,
-      "status": "UPCOMING",
-      "startTime": "08:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Cricket",
-      "title": "Mustafa Fragrance House Strikers vs Royal Oman Stallions (Oman D20 2026)",
-      "tournament": "Oman D20 2026",
-      "match_id": 4251099,
-      "status": "UPCOMING",
-      "startTime": "08:30:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251099_53163_MFR_ROS_fc-web.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Stoke City F.C. vs West Bromwich Albion F.C. (EFL Championship 2026-27)",
-      "tournament": "EFL Championship 2026-27",
-      "match_id": 4250027,
-      "status": "UPCOMING",
-      "startTime": "06:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250027_52993_STK_WBA_fc-web.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Levante vs Deportivo Alaves (LALIGA 2026-27)",
-      "tournament": "LALIGA 2026-27",
-      "match_id": 4247726,
-      "status": "UPCOMING",
-      "startTime": "06:30:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247726_53004_LET_ALA_FC-Web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Villarreal CF vs Rayo Vallecano (LALIGA 2026-27)",
-      "tournament": "LALIGA 2026-27",
-      "match_id": 4247721,
-      "status": "UPCOMING",
-      "startTime": "08:45:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247721_53004_VIL_RVL_FC-Web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Al-Nassr FC vs Al-Shabab FC (Roshn Saudi League 2026-2027)",
-      "tournament": "Roshn Saudi League 2026-2027",
-      "match_id": 4250992,
-      "status": "UPCOMING",
-      "startTime": "09:30:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250992_53025_ANF_ASF_FC-Web_1795077036370.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Malaga vs FC Barcelona (LALIGA 2026-27)",
-      "tournament": "LALIGA 2026-27",
-      "match_id": 4247727,
-      "status": "UPCOMING",
-      "startTime": "11:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247727_53004_MAG_BAR_FC-Web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Real Betis vs Racing Club de Santander (LALIGA 2026-27)",
-      "tournament": "LALIGA 2026-27",
-      "match_id": 4247718,
-      "status": "UPCOMING",
-      "startTime": "01:30:00 AM 13-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247718_53004_RB_RAC_FC-Web.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -565,49 +121,12 @@
     },
     {
       "category": "Cricket",
-      "title": "TBC vs TBC (Gelephu Men's T20I Series 2026)",
+      "title": "Maldives vs Thailand (Gelephu Men's T20I Series 2026)",
       "tournament": "Gelephu Men's T20I Series 2026",
       "match_id": 4251330,
       "status": "UPCOMING",
       "startTime": "09:00:00 AM 13-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Hockey",
-      "title": "Argentina vs France (FIH Pro League Men's Season 8 2026)",
-      "tournament": "FIH Pro League Men's Season 8 2026",
-      "match_id": 4251354,
-      "status": "UPCOMING",
-      "startTime": "03:30:00 AM 13-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_MDV_THA_fc-web.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -675,80 +194,6 @@
       }
     },
     {
-      "category": "Football",
-      "title": "Chelsea F.C. Women vs London City Lionesses (Barclays Women's Super League 2026-27)",
-      "tournament": "Barclays Women's Super League 2026-27",
-      "match_id": 4250778,
-      "status": "UPCOMING",
-      "startTime": "06:15:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250778_53038_CHE-W_LCL_fc-web.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Kabaddi",
-      "title": "Amdavad Heritage Heroes vs Jamnagar Warriors (Gujarat Kabaddi League 2026)",
-      "tournament": "Gujarat Kabaddi League 2026",
-      "match_id": 4251590,
-      "status": "UPCOMING",
-      "startTime": "07:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251590_53186_AHH_JAW_fc-web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
       "category": "Cricket",
       "title": "Majees Titans vs Yalla Shabab Giants (Oman D20 2026)",
       "tournament": "Oman D20 2026",
@@ -786,50 +231,13 @@
       }
     },
     {
-      "category": "Football",
-      "title": "Las Palmas vs RC Celta Fortuna (LALIGA Hypermotion 2026-27)",
-      "tournament": "LALIGA Hypermotion 2026-27",
-      "match_id": 4251313,
+      "category": "Cricket",
+      "title": "Bahrain vs Nepal A (Gelephu Men's T20I Series 2026)",
+      "tournament": "Gelephu Men's T20I Series 2026",
+      "match_id": 4251331,
       "status": "UPCOMING",
-      "startTime": "01:30:00 AM 13-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Charlton Athletic F.C vs Swansea City A.F.C. (EFL Championship 2026-27)",
-      "tournament": "EFL Championship 2026-27",
-      "match_id": 4251204,
-      "status": "UPCOMING",
-      "startTime": "08:30:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Football-old-copy.jpg",
+      "startTime": "01:00:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251323_53177_BRN_NEP-A_fc-web.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -861,12 +269,12 @@
     },
     {
       "category": "Cricket",
-      "title": "TBC vs TBC (Gelephu Men's T20I Series 2026)",
-      "tournament": "Gelephu Men's T20I Series 2026",
-      "match_id": 4251331,
+      "title": "South Australian Scorpions vs Western Australia Women (Women's National Cricket League, 2026/27)",
+      "tournament": "Women's National Cricket League, 2026/27",
+      "match_id": 4249534,
       "status": "UPCOMING",
-      "startTime": "01:00:00 PM 13-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+      "startTime": "05:30:00 AM 14-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249534_53075_SAU-W_WA-W_fc-web.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -1008,87 +416,13 @@
       }
     },
     {
-      "category": "Kabaddi",
-      "title": "Bharuch Lions vs Baroda Super Raiders (Gujarat Kabaddi League 2026)",
-      "tournament": "Gujarat Kabaddi League 2026",
-      "match_id": 4251591,
+      "category": "Cricket",
+      "title": "Bengaluru Thunders vs Delhi Legends (Super T10 League 2026)",
+      "tournament": "Super T10 League 2026",
+      "match_id": 4251573,
       "status": "UPCOMING",
-      "startTime": "08:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251591_53186_BHL_BSR_fc-web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Kabaddi",
-      "title": "Rajkot Rangers vs Surat Stallions (Gujarat Kabaddi League 2026)",
-      "tournament": "Gujarat Kabaddi League 2026",
-      "match_id": 4251592,
-      "status": "UPCOMING",
-      "startTime": "09:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251592_53186_RR_SS_fc-web.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Kabaddi",
-      "title": "Bhavnagar Bulls vs Gandhinagar Garudas (Gujarat Kabaddi League 2026)",
-      "tournament": "Gujarat Kabaddi League 2026",
-      "match_id": 4251593,
-      "status": "UPCOMING",
-      "startTime": "10:00:00 PM 12-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_Kabaddi-old-copy.jpg",
+      "startTime": "05:00:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -1120,12 +454,789 @@
     },
     {
       "category": "Cricket",
-      "title": "Bengaluru Thunders vs Delhi Legends (Super T10 League 2026)",
-      "tournament": "Super T10 League 2026",
-      "match_id": 4251573,
+      "title": "Gulf Giants vs Desert Vipers (DP World ILT20 2026)",
+      "tournament": "DP World ILT20 2026",
+      "match_id": 4251077,
       "status": "UPCOMING",
-      "startTime": "05:00:00 PM 13-12-2026",
+      "startTime": "08:00:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251077_53162_GG_DV_FC-WEB.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Chennai Kings vs Bihar Yoddhas (Super T10 League 2026)",
+      "tournament": "Super T10 League 2026",
+      "match_id": 4251574,
+      "status": "UPCOMING",
+      "startTime": "08:00:00 PM 13-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Atletico de Madrid vs Valencia CF (LALIGA 2026-27)",
+      "tournament": "LALIGA 2026-27",
+      "match_id": 4247719,
+      "status": "UPCOMING",
+      "startTime": "06:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247719_53004_ATM_VAL_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Mustafa Fragrance House Strikers vs Muscat Thunderers (Oman D20 2026)",
+      "tournament": "Oman D20 2026",
+      "match_id": 4251102,
+      "status": "UPCOMING",
+      "startTime": "08:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251102_53163_MFR_MUT_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Deportivo de La Coruna vs Athletic Club (LALIGA 2026-27)",
+      "tournament": "LALIGA 2026-27",
+      "match_id": 4247722,
+      "status": "UPCOMING",
+      "startTime": "08:45:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247722_53004_COR_ATH_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Real Sociedad vs Getafe CF (LALIGA 2026-27)",
+      "tournament": "LALIGA 2026-27",
+      "match_id": 4247724,
+      "status": "UPCOMING",
+      "startTime": "11:00:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247724_53004_RS_GEF_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Real Madrid vs CA Osasuna (LALIGA 2026-27)",
+      "tournament": "LALIGA 2026-27",
+      "match_id": 4247725,
+      "status": "UPCOMING",
+      "startTime": "01:30:00 AM 14-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247725_53004_RM_OSN_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Manchester United Women vs Brighton and Hove Albion Women (Barclays Women's Super League 2026-27)",
+      "tournament": "Barclays Women's Super League 2026-27",
+      "match_id": 4250779,
+      "status": "UPCOMING",
+      "startTime": "05:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250779_53038_MUN-W_BHA-W_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Crystal Palace Women vs Manchester City Women (Barclays Women's Super League 2026-27)",
+      "tournament": "Barclays Women's Super League 2026-27",
+      "match_id": 4250780,
+      "status": "UPCOMING",
+      "startTime": "05:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250780_53038_CP-W_MCI-W_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Eibar vs Sporting de Gijón (LALIGA Hypermotion 2026-27)",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": 4251314,
+      "status": "UPCOMING",
+      "startTime": "06:30:00 PM 13-12-2026",
+      "image": "https://images.fancode.com/aig/match/v1797110114701/4251314_CASACARDS_APP.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Birmingham City F.C. Women vs Liverpool Women (Barclays Women's Super League 2026-27)",
+      "tournament": "Barclays Women's Super League 2026-27",
+      "match_id": 4250781,
+      "status": "UPCOMING",
+      "startTime": "07:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250781_53038_BIR-W_LIV-W_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "West Ham United Women vs Aston Villa Women (Barclays Women's Super League 2026-27)",
+      "tournament": "Barclays Women's Super League 2026-27",
+      "match_id": 4250782,
+      "status": "UPCOMING",
+      "startTime": "07:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4250782_53038_WHU-W_AST-W_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Granada vs Girona FC (LALIGA Hypermotion 2026-27)",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": 4251315,
+      "status": "UPCOMING",
+      "startTime": "08:45:00 PM 13-12-2026",
+      "image": "https://images.fancode.com/aig/match/v1797109179605/4251315_CASACARDS_APP.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Hockey",
+      "title": "Argentina vs France (FIH Pro League Men's Season 8 2026)",
+      "tournament": "FIH Pro League Men's Season 8 2026",
+      "match_id": 4251355,
+      "status": "UPCOMING",
+      "startTime": "03:30:00 AM 14-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Jersey vs Namibia (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "match_id": 4251190,
+      "status": "UPCOMING",
+      "startTime": "08:45:00 AM 14-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251190_53172_JSY_NAM_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Nepal vs Canada (ICC Cricket World Cup Qualifiers Playoff, 2026)",
+      "tournament": "ICC Cricket World Cup Qualifiers Playoff, 2026",
+      "match_id": 4251191,
+      "status": "UPCOMING",
+      "startTime": "08:45:00 AM 14-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251191_53172_NEP_CAN_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Badminton",
+      "title": "Finals vs China (HSBC BWF World Tour Finals China 2026)",
+      "tournament": "HSBC BWF World Tour Finals China 2026",
+      "match_id": 4251347,
+      "status": "UPCOMING",
+      "startTime": "11:30:00 AM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Western Sydney Wanderers vs Wellington Phoenix (A-League 2026-27)",
+      "tournament": "A-League 2026-27",
+      "match_id": 4249873,
+      "status": "UPCOMING",
+      "startTime": "01:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249873_53101_SYW_WEL_fc-Web_1792223292632.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Bengaluru Thunders vs Mumbai Xtreme (Super T10 League 2026)",
+      "tournament": "Super T10 League 2026",
+      "match_id": 4251575,
+      "status": "UPCOMING",
+      "startTime": "11:00:00 AM 14-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Tennis",
+      "title": "ATP Next Gen Finals 2026 vs Reggio Calabria, Italy (ATP Next Gen Finals 2026)",
+      "tournament": "ATP Next Gen Finals 2026",
+      "match_id": 4251160,
+      "status": "UPCOMING",
+      "startTime": "06:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/ATP-Next-Gen-Finals_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Golf",
+      "title": "Day 3 - Featured Groups vs Naples, Florida (Grant Thornton Invitational 2026)",
+      "tournament": "Grant Thornton Invitational 2026",
+      "match_id": 4250895,
+      "status": "UPCOMING",
+      "startTime": "07:15:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Golf",
+      "title": "Day 3 - World Feed vs Naples, Florida (Grant Thornton Invitational 2026)",
+      "tournament": "Grant Thornton Invitational 2026",
+      "match_id": 4250894,
+      "status": "UPCOMING",
+      "startTime": "11:30:00 PM 13-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
