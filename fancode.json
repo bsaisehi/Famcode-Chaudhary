@@ -2,49 +2,12 @@
   "Author": "Shiv Chaudhary",
   "Telegram": "https://t.me/VoidXDevs",
   "name": "FanCode Live Matches API",
-  "updatedAt": "17/12/2026, 10:44:23 pm",
-  "_src_updated": "04:09:06 AM 18-12-2026",
+  "updatedAt": "18/12/2026, 01:47:49 am",
+  "_src_updated": "07:13:25 AM 18-12-2026",
   "total_matches": 35,
   "live_matches": 0,
   "upcoming_matches": 35,
   "matches": [
-    {
-      "category": "Cricket",
-      "title": "New Zealand vs Australia (New Zealand tour of Australia, 2026-27)",
-      "tournament": "New Zealand tour of Australia, 2026-27",
-      "match_id": 4250960,
-      "status": "PAUSED",
-      "startTime": "06:00:00 AM 17-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
     {
       "category": "Cricket",
       "title": "England vs South Africa (England tour of South Africa, 2026-27)",
@@ -417,6 +380,43 @@
     },
     {
       "category": "Cricket",
+      "title": "Tasmania Women vs Victoria Women (Women's National Cricket League, 2026-27)",
+      "tournament": "Women's National Cricket League, 2026-27",
+      "match_id": 4249538,
+      "status": "UPCOMING",
+      "startTime": "05:00:00 AM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
       "title": "Ganga Warriors vs Har Ki Pauri Knight (Haridwar T20 League 2026)",
       "tournament": "Haridwar T20 League 2026",
       "match_id": 4251652,
@@ -527,43 +527,6 @@
       }
     },
     {
-      "category": "Cricket",
-      "title": "Tasmania Women vs Victoria Women (Women's National Cricket League, 2026-27)",
-      "tournament": "Women's National Cricket League, 2026-27",
-      "match_id": 4249538,
-      "status": "UPCOMING",
-      "startTime": "05:00:00 AM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249538_53075_TAS-W_VCT-W_fc-web.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
       "category": "Football",
       "title": "West Bromwich Albion F.C. vs Sheffield United F.C. (EFL Championship 2026-27)",
       "tournament": "EFL Championship 2026-27",
@@ -571,43 +534,6 @@
       "status": "UPCOMING",
       "startTime": "01:30:00 AM 19-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4250028_52993_WBA_SHF_fc-web.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
-      "category": "Football",
-      "title": "Sydney FC vs Perth Glory (A-League 2026-27)",
-      "tournament": "A-League 2026-27",
-      "match_id": 4249874,
-      "status": "UPCOMING",
-      "startTime": "02:10:00 PM 18-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -682,6 +608,43 @@
       "status": "UPCOMING",
       "startTime": "09:00:00 AM 19-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/FC_Sports_Default_cricket-old.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Sydney FC vs Perth Glory (A-League 2026-27)",
+      "tournament": "A-League 2026-27",
+      "match_id": 4249874,
+      "status": "UPCOMING",
+      "startTime": "02:10:00 PM 18-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249874_53101_SYD_PG_fc-Web_1792223294859.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -897,13 +860,13 @@
       }
     },
     {
-      "category": "Live Events",
-      "title": "Knockout Phase Draw vs Nyon, Switzerland (UEFA Women's Champions League Knockout Phase Draw)",
-      "tournament": "UEFA Women's Champions League Knockout Phase Draw",
-      "match_id": 4251349,
+      "category": "Football",
+      "title": "Wellington Phoenix vs Auckland (A-League 2026-27)",
+      "tournament": "A-League 2026-27",
+      "match_id": 4249875,
       "status": "UPCOMING",
-      "startTime": "05:30:00 PM 18-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
+      "startTime": "09:30:00 AM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -934,13 +897,13 @@
       }
     },
     {
-      "category": "Football",
-      "title": "Wellington Phoenix vs Auckland (A-League 2026-27)",
-      "tournament": "A-League 2026-27",
-      "match_id": 4249875,
+      "category": "Live Events",
+      "title": "Knockout Phase Draw vs Nyon, Switzerland (UEFA Women's Champions League Knockout Phase Draw)",
+      "tournament": "UEFA Women's Champions League Knockout Phase Draw",
+      "match_id": 4251349,
       "status": "UPCOMING",
-      "startTime": "09:30:00 AM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249875_53101_WEL_AFC_fc-Web_1792223293367.jpg",
+      "startTime": "05:30:00 PM 18-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/ii.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -1008,13 +971,13 @@
       }
     },
     {
-      "category": "Football",
-      "title": "Brisbane Roar vs Western Sydney Wanderers (A-League 2026-27)",
-      "tournament": "A-League 2026-27",
-      "match_id": 4249876,
+      "category": "Cricket",
+      "title": "Vedanta Royal vs Roorkee Striker (Haridwar T20 League 2026)",
+      "tournament": "Haridwar T20 League 2026",
+      "match_id": 4251654,
       "status": "UPCOMING",
-      "startTime": "11:30:00 AM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
+      "startTime": "05:00:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251654_53191_VER_ROS_FC-Web.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -1045,13 +1008,13 @@
       }
     },
     {
-      "category": "Cricket",
-      "title": "Vedanta Royal vs Roorkee Striker (Haridwar T20 League 2026)",
-      "tournament": "Haridwar T20 League 2026",
-      "match_id": 4251654,
+      "category": "Football",
+      "title": "Brisbane Roar vs Western Sydney Wanderers (A-League 2026-27)",
+      "tournament": "A-League 2026-27",
+      "match_id": 4249876,
       "status": "UPCOMING",
-      "startTime": "05:00:00 PM 19-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251654_53191_VER_ROS_FC-Web.png",
+      "startTime": "11:30:00 AM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249876_53101_BRB_SYW_fc-Web_1792223292296.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -1274,6 +1237,43 @@
       "status": "UPCOMING",
       "startTime": "06:15:00 PM 19-12-2026",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4250784_53038_BHA-W_CHE-W_fc-web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Cricket",
+      "title": "Yalla Shabab Giants vs Majees Titans (Oman D20 2026)",
+      "tournament": "Oman D20 2026",
+      "match_id": 4251111,
+      "status": "UPCOMING",
+      "startTime": "08:30:00 PM 19-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4251111_53163_YSG_MAT_fc-web.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
