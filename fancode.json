@@ -2,11 +2,11 @@
   "Author": "Shiv Chaudhary",
   "Telegram": "https://t.me/VoidXDevs",
   "name": "FanCode Live Matches API",
-  "updatedAt": "25/12/2026, 02:07:12 pm",
-  "_src_updated": "07:30:49 PM 25-12-2026",
-  "total_matches": 37,
+  "updatedAt": "25/12/2026, 07:44:31 pm",
+  "_src_updated": "01:05:16 AM 26-12-2026",
+  "total_matches": 38,
   "live_matches": 0,
-  "upcoming_matches": 37,
+  "upcoming_matches": 38,
   "matches": [
     {
       "category": "Cricket",
@@ -1348,6 +1348,43 @@
       "status": "UPCOMING",
       "startTime": "01:15:00 PM 01-01-2027",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-Web.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Auckland vs Adelaide United (A-League 2026-27)",
+      "tournament": "A-League 2026-27",
+      "match_id": 4249887,
+      "status": "UPCOMING",
+      "startTime": "09:30:00 AM 01-01-2027",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249887_53101_AFC_ADL_fc-Web_1792223294713.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
