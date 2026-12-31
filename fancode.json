@@ -2,11 +2,11 @@
   "Author": "Shiv Chaudhary",
   "Telegram": "https://t.me/VoidXDevs",
   "name": "FanCode Live Matches API",
-  "updatedAt": "30/12/2026, 10:55:14 pm",
-  "_src_updated": "04:15:40 AM 31-12-2026",
-  "total_matches": 36,
+  "updatedAt": "31/12/2026, 03:13:22 am",
+  "_src_updated": "08:38:11 AM 31-12-2026",
+  "total_matches": 38,
   "live_matches": 0,
-  "upcoming_matches": 36,
+  "upcoming_matches": 38,
   "matches": [
     {
       "category": "Cricket",
@@ -157,43 +157,6 @@
       }
     },
     {
-      "category": "Football",
-      "title": "Central Coast Mariners vs Melbourne City (A-League 2026-27)",
-      "tournament": "A-League 2026-27",
-      "match_id": 4249886,
-      "status": "UPCOMING",
-      "startTime": "01:30:00 PM 31-12-2026",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249886_53101_CCM_MLC_fc-Web_1792223294793.jpg",
-      "language": "ENGLISH",
-      "streams": {
-        "primary": "",
-        "fancode_cdn": "",
-        "fancode_bd_cdn": "",
-        "fancode_np_cdn": "",
-        "fancode_lk_cdn": "",
-        "backup": {
-          "fancode_cdn": "",
-          "fancode_cdn_v1": "",
-          "fancode_dai_cdn": ""
-        }
-      },
-      "auto_streams": {
-        "ENGLISH": {
-          "streams": {
-            "240p": "",
-            "360p": "",
-            "480p": "",
-            "540p": "",
-            "720p": "",
-            "1080p": ""
-          },
-          "cookie": "",
-          "expires": "1783167966",
-          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
-        }
-      }
-    },
-    {
       "category": "Cricket",
       "title": "Melbourne Renegades vs Sydney Sixers (Big Bash League, 2026-27)",
       "tournament": "Big Bash League, 2026-27",
@@ -238,6 +201,43 @@
       "status": "UPCOMING",
       "startTime": "01:45:00 PM 01-01-2027",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-web_1797426126413.jpg",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Central Coast Mariners vs Melbourne City (A-League 2026-27)",
+      "tournament": "A-League 2026-27",
+      "match_id": 4249886,
+      "status": "UPCOMING",
+      "startTime": "01:30:00 PM 31-12-2026",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249886_53101_CCM_MLC_fc-Web_1792223294793.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -713,12 +713,12 @@
     },
     {
       "category": "Football",
-      "title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
-      "tournament": "A-League 2026-27",
-      "match_id": 4249890,
+      "title": "Rayo Vallecano vs Atletico de Madrid (LALIGA 2026-27)",
+      "tournament": "LALIGA 2026-27",
+      "match_id": 4247743,
       "status": "UPCOMING",
-      "startTime": "02:15:00 PM 02-01-2027",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
+      "startTime": "06:30:00 PM 02-01-2027",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247743_53004_RVL_ATM_FC-Web.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -750,12 +750,12 @@
     },
     {
       "category": "Football",
-      "title": "Rayo Vallecano vs Atletico de Madrid (LALIGA 2026-27)",
-      "tournament": "LALIGA 2026-27",
-      "match_id": 4247743,
+      "title": "Sydney FC vs Brisbane Roar (A-League 2026-27)",
+      "tournament": "A-League 2026-27",
+      "match_id": 4249890,
       "status": "UPCOMING",
-      "startTime": "06:30:00 PM 02-01-2027",
-      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247743_53004_RVL_ATM_FC-Web.png",
+      "startTime": "02:15:00 PM 02-01-2027",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
@@ -1311,6 +1311,80 @@
       "status": "UPCOMING",
       "startTime": "11:00:00 PM 03-01-2027",
       "image": "https://www.fancode.com/skillup-uploads/cms-media/4247747_53004_MAG_ELC_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "RC Celta vs Deportivo de La Coruna (LALIGA 2026-27)",
+      "tournament": "LALIGA 2026-27",
+      "match_id": 4247744,
+      "status": "UPCOMING",
+      "startTime": "01:30:00 AM 04-01-2027",
+      "image": "https://www.fancode.com/skillup-uploads/cms-media/4247744_53004_CEV_COR_FC-Web.png",
+      "language": "ENGLISH",
+      "streams": {
+        "primary": "",
+        "fancode_cdn": "",
+        "fancode_bd_cdn": "",
+        "fancode_np_cdn": "",
+        "fancode_lk_cdn": "",
+        "backup": {
+          "fancode_cdn": "",
+          "fancode_cdn_v1": "",
+          "fancode_dai_cdn": ""
+        }
+      },
+      "auto_streams": {
+        "ENGLISH": {
+          "streams": {
+            "240p": "",
+            "360p": "",
+            "480p": "",
+            "540p": "",
+            "720p": "",
+            "1080p": ""
+          },
+          "cookie": "",
+          "expires": "1783167966",
+          "expire_date": "Saturday, July 4, 2026, 5:56:06 PM"
+        }
+      }
+    },
+    {
+      "category": "Football",
+      "title": "Las Palmas vs Tenerife (LALIGA Hypermotion 2026-27)",
+      "tournament": "LALIGA Hypermotion 2026-27",
+      "match_id": 4251641,
+      "status": "UPCOMING",
+      "startTime": "11:00:00 PM 03-01-2027",
+      "image": "https://images.fancode.com/aig/match/v1797164445600/4251641_CASACARDS_APP.png",
       "language": "ENGLISH",
       "streams": {
         "primary": "",
